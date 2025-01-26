@@ -3,19 +3,32 @@ Welcome to the M.A.I.D Wiki! Here, you’ll find everything you need to install,
 
 Table of Contents
 [Introduction & Disclaimer](https://github.com/MaidLabs/M.A.I.D/wiki/_new#introduction--disclaimer)
+
 [Key Features](https://github.com/MaidLabs/M.A.I.D/wiki/_new#key-features)
+
 [Installation & Setup](https://github.com/MaidLabs/M.A.I.D/wiki/_new#installation--setup)
+
 [Basic Workflow Overview](https://github.com/MaidLabs/M.A.I.D/wiki/_new#basic-workflow-overview)
 [Using Each Plugin](https://github.com/MaidLabs/M.A.I.D/wiki/_new#using-each-plugin)
+
 [Preprocessing Plugin](https://github.com/MaidLabs/M.A.I.D/wiki/_new#preprocessing-plugin)
+
 [Data Exploration Plugin](https://github.com/MaidLabs/M.A.I.D/wiki/_new#data-exploration-plugin)
+
 [Training Plugin](https://github.com/MaidLabs/M.A.I.D/wiki/_new#training-plugin)
+
 [Evaluation/Inference Plugin](https://github.com/MaidLabs/M.A.I.D/wiki/_new#evaluationinference-plugin)
+
 [Advanced Usage](https://github.com/MaidLabs/M.A.I.D/wiki/_new#advanced-usage)
+
 [Partial Freezing & Grad-CAM Explanations](https://github.com/MaidLabs/M.A.I.D/wiki/_new#partial-freezing--grad-cam-explanations)
+
 [Optuna Hyperparameter Tuning](https://github.com/MaidLabs/M.A.I.D/wiki/_new#optuna-hyperparameter-tuning)
+
 [FAQ & Troubleshooting](https://github.com/MaidLabs/M.A.I.D/wiki/_new#faq--troubleshooting)
+
 [License](https://github.com/MaidLabs/M.A.I.D/wiki/_new#license)
+
 Introduction & Disclaimer
 M.A.I.D (Modular AI-based Imaging & Diagnostics) is a PyQt5 graphical toolkit aiming to make image analysis, deep-learning model training, and advanced interpretability accessible—especially for biomedical researchers.
 
@@ -28,12 +41,13 @@ Deep Learning & PyTorch Lightning: Provides a variety of CNN backbones (ResNet, 
 Data Exploration & Visualization: Automatic bar charts of class distributions, sample image previews, logging.
 Interpretability Tools: Grad-CAM, Grad-CAM++, SHAP, confusion matrices, classification reports, calibration curves, etc.
 Ease-of-Use & Customization: Minimal coding required—everything is driven by a user interface with checkboxes and spinners, but the code is open for further extension.
+
 Installation & Setup
 Clone the Repository
 
 bash
 Copy
-git clone https://github.com/your-username/maid.git
+git clone https://github.com/your-username/m.a.i.d.git
 cd maid
 (Optional) Create a Virtual Environment
 
@@ -219,6 +233,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, 
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN 
 THE SOFTWARE.
+
 Thank you for using M.A.I.D! We hope this Wiki page helps you set up, explore, and maximize your deep-learning workflows. For questions, bug reports, or feature requests, please open an Issue on this repository.
 
-<sup>Remember: M.A.I.D is not approved for clinical or diagnostic use.
+Remember: M.A.I.D is not approved for clinical or diagnostic use.
