@@ -95,6 +95,8 @@ Although you can jump around tabs, a typical workflow often looks like:
 
 ### Preprocessing Plugin
 
+![image](https://github.com/user-attachments/assets/05e8c22e-b399-480c-a44f-605593495f71)
+
 **Goal**: Prepares images (enhancement, thresholding, morphological ops, channel extraction) either as a single sample preview or in bulk.
 
 1. **Single Image Preprocessing**  
@@ -124,6 +126,8 @@ Although you can jump around tabs, a typical workflow often looks like:
 
 ### Data Exploration Plugin
 
+![image](https://github.com/user-attachments/assets/8ddcafcf-b887-4c92-bad6-1b40faee2f9d)
+
 **Goal**: Provides an overview of your dataset’s folder structure, class distribution, and sample images.
 
 1. **Data Folder**: Select the top-level folder with subfolders for each class (e.g., `data/ClassA`, `data/ClassB`).  
@@ -140,6 +144,8 @@ This step is crucial to ensure:
 ---
 
 ### Training Plugin
+
+![image](https://github.com/user-attachments/assets/db8090f3-631d-4fcd-86ac-c1981cf49dea)
 
 **Goal**: Train a deep neural network with advanced options and minimal code from your side.
 
@@ -178,6 +184,8 @@ This step is crucial to ensure:
 ---
 
 ### Evaluation/Inference Plugin
+
+![image](https://github.com/user-attachments/assets/c95d79c8-f029-4bdc-b77b-71709770e51e)
 
 **Goal**: Deploy or test your trained model on new data, visualize predictions, and analyze interpretability metrics.
 
